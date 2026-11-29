@@ -1,0 +1,25 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Exercise {
+  id        Int      @id @default(autoincrement())
+  slug      String   @unique
+  name      String
+  category  String
+  level     String
+  muscles   String
+  summary   String
+  reps      String
+  // Tableaux stockés en JSON (texte) : étapes, conseils, positions du bonhomme
+  steps     String
+  tips      String
+  keyframes String
+  tempoMs   Int      @default(900)
+  createdAt DateTime @default(now())
+}
