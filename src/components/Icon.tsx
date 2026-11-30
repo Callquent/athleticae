@@ -1,6 +1,6 @@
 export type IconName =
   | "up" | "down" | "copy" | "trash" | "play" | "pause"
-  | "next" | "prev" | "stop" | "grip" | "plus";
+  | "next" | "prev" | "stop" | "grip" | "plus" | "edit";
 
 export default function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
   const common = {
@@ -33,6 +33,7 @@ export default function Icon({ name, size = 18 }: { name: IconName; size?: numbe
           <circle cx="9" cy="18" r="1.5" /><circle cx="15" cy="18" r="1.5" />
         </g>
       )}
+      {name === "edit" && <path {...common} d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z" />}
       {name === "plus" && <path {...common} d="M12 5v14M5 12h14" />}
     </svg>
   );

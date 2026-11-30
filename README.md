@@ -1,4 +1,4 @@
-# Mouvement : exercices sportifs avec bonhomme animé
+# Athleticae : exercices sportifs avec bonhomme animé
 
 Next.js 15 (App Router) + Prisma + SQLite.
 

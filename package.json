@@ -1,5 +1,5 @@
 {
-  "name": "sport-exercices",
+  "name": "athleticae",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -10,8 +10,8 @@
     "db:push": "prisma db push",
     "db:seed": "tsx prisma/seed.ts",
     "setup": "prisma db push && tsx prisma/seed.ts",
-    "predev": "prisma db push --skip-generate",
-    "prestart": "prisma db push --skip-generate"
+    "predev": "prisma db push",
+    "prestart": "prisma db push"
   },
   "dependencies": {
     "@prisma/client": "^6.2.0",

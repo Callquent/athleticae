@@ -23,3 +23,12 @@ model Exercise {
   tempoMs   Int      @default(900)
   createdAt DateTime @default(now())
 }
+
+model Workout {
+  id        Int      @id @default(autoincrement())
+  name      String
+  // Liste JSON : [{ exId, work, rest }] (effort et repos en secondes)
+  items     String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
