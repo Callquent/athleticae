@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Athleticae">
-  <rect width="64" height="64" rx="14" fill="#2f5bff"/>
-  <g fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="32" cy="14" r="5.5"/>
-    <path d="M32 22v17"/>
-    <path d="M32 26L20 16M32 26l12-10"/>
-    <path d="M32 39L22 53M32 39l10 14"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="128" fill="#e5532f"/><g fill="none" stroke="#fff" color="#fff" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"><g fill="#fff" stroke="none"><rect x="48" y="207" width="43" height="96" rx="18"/><rect x="100" y="165" width="60" height="180" rx="28"/><rect x="352" y="165" width="60" height="180" rx="28"/><rect x="421" y="207" width="43" height="96" rx="18"/><rect x="150" y="239" width="212" height="32" rx="0"/></g></g></svg>
